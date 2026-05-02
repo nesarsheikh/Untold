@@ -1,0 +1,73 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+body {
+  background-color: #f0f0f0;
+}
+.header {
+  background-color: #6fc1f6;
+  padding: 16px;
+  display: flex;
+  gap: 10px;
+
+  h1 {
+    color: white;
+  }
+  input {
+    padding: 2px;
+    border-radius: 8px;
+    border: 1px solid #f0f0f0;
+    background-color: white;
+    width: 30vw;
+    margin-left: 20px;
+  }
+}
+.link {
+  margin-top: 14px;
+  text-decoration: none;
+}
+.main {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+.img {
+  width: 40px;
+  border-radius: 50%;
+}
+.mid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  .shayari1 {
+    background-image: url("https://w0.peakpx.com/wallpaper/369/744/HD-wallpaper-snow-covered-mountain-with-background-of-dark-sky-and-moon-during-nighttime-nature.jpg");
+    object-fit: contain;
+    color: rgb(246, 236, 236);
+    box-shadow: rgb(246, 236, 236);
+    animation: change 20s linear infinite;
+  }
+  pre {
+    border: 2px solid #f0f0f0;
+    padding: 10px;
+    border-radius: 12px;
+  }
+}
+.logo {
+  display: flex;
+  gap: 24px;
+  place-content: center;
+}
+@keyframes change {
+    0% {
+      background-image: url("https://e0.pxfuel.com/wallpapers/360/429/desktop-wallpaper-moon-and-background-night-moon.jpg");
+    }
+    50% {
+        background-image:url("https://i.pinimg.com/736x/68/d2/87/68d2874c38c929c5b519955084cdb5fa.jpg")
+    }
+    75% {
+        background-image: url("https://wallup.net/wp-content/uploads/2016/01/221723-Portal-Portal_2-video_games-concept_art-300x200.jpg");
+    }
+  }
